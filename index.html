@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pokémon TCG</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+<div id="loading">
+    <img src="image/pokeball.gif" alt="Loading">
+    <p>Searching Pokémon...</p>
+</div>
+<body>
+<form action="get" id="form">
+    <input type="text" id="name_card" placeholder="Pikachu">
+    <button type="submit" id="find_card">🔎<span class="search"> Search</span></button>
+</form>
+
+<div class="card">
+
+    <!-- tampilan beruntun -->
+    <div id="left_container"></div>
+    <div id="center_container"></div>
+    <div id="right_container"></div>
+</div>
+
+<button class="info-btn" onclick="window.location.href = 'infoapp/infoApp.html'">
+    <i class="fa-solid fa-circle-info"></i></button>
+
+<footer>Ezra JFP | Created 2026</footer>
+<script src="pokemon.js"></script>
+</body>
+</html>

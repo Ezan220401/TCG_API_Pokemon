@@ -1,0 +1,239 @@
+/* Style dasar untuk body dan layout */
+body {
+    padding: 20px;
+    background-color: #1E2A38;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text:white;
+}
+footer {
+    text-align: center;
+}
+
+#loading{
+    position:fixed;
+    inset:0;
+    background:#1E2A38;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    z-index:9999;
+}
+
+#loading img{
+    width:120px;
+    height:120px;
+    box-shadow:none;
+    animation:none;
+}
+
+#loading p{
+    color:white;
+    font-size:20px;
+    margin-top:20px;
+}
+
+.info-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: #1f1f1f;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.info-btn:hover {
+  background: crimson;
+  transform: scale(1.1);
+}
+
+#form {
+    margin: 10px;
+}
+
+#form input {
+    border-radius: 5px;
+    border: 1px solid #F4F6F8;
+    border-width: 1px;
+    height: 40px;
+    width: 86%;
+}
+
+#form button{
+    border-radius: 5px;
+    height: 50px;
+    width: 10%;
+
+    border-radius: 10%;
+    border: none;
+
+    background: #1f1f1f;
+    color: white;
+    font-size: auto;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#form button:hover{
+    background-color: gold;
+    border: black;
+    border-width: 1px;
+    transform: scale(1.1);
+}
+
+header {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.card{
+    display:grid;
+    
+    /* bagus untuk singgle */
+    /* grid-template-columns: 350px 1fr; 
+    gap:30px;
+
+    /* bagus untuk album */
+    /* justify-content: center; */
+    grid-template-columns: repeat(3, 1fr);
+}
+
+#pokemon_card_container, #info_container {
+    padding: 1px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: whitesmoke;
+    max-width: 650px;
+    margin: 20px auto;
+
+}
+
+/* DEFAULT */
+#left_container,
+#center_container,
+#right_container{
+    display: none;
+}
+
+/* MODE ALBUM */
+#left_container,
+#center_container,
+#right_container{
+
+    width: 90%;
+    background: whitesmoke;
+    padding: 20px;
+    border-radius: 10px;
+    display: grid;
+
+    grid-template-columns: repeat(3, 3fr);
+    gap: 20px;
+}
+
+
+/* Style untuk gambar kartu */
+img{
+    width: 100%;
+    max-width: 300px;
+    height: 90%;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 10px;
+}
+
+img:hover{
+    
+    background: crimson;
+    border: 1px solid white;
+}
+
+/* Style untuk teks informasi kartu */
+h2 {
+    text-decoration: underline;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    width: 100%;
+}
+
+h4 {
+    background-color: yellow;
+    color: black;
+    padding-left: 50px;
+    padding-top: 0px;
+    border-radius: 5px;
+    text-align: left;
+    width: 80%;
+    margin-top: 10px;
+}
+
+p {
+    padding: 10px;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+.card.one-page{
+    display:flex;
+    justify-content:center;
+}
+.card.two-page{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+.card.three-page{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 1024px) {
+    body {
+        padding: 10px;
+    }
+
+    #pokemon_card_container, #info_container {
+        max-width: 90%;
+    }
+
+    img{
+        max-width: 80%;
+    }
+
+    h3, h4 {
+        font-size: 1rem;
+        max-width: 90%;
+        margin-top: 10px;
+    }
+
+    .card {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+@media (max-width: 786px) {
+        #left_container,
+        #center_container,
+        #right_container{
+        grid-template-columns: repeat(2, 3fr);
+        gap: 2px;
+    }
+
+    span.search {
+        display: none;
+    }
+}
